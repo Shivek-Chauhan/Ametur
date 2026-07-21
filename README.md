@@ -1,0 +1,2 @@
+# Ametur
+Starting Git
